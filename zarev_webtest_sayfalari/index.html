@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Zarev Shield web içerik taraması testleri</title><style>
+body{margin:0;background:#0A101C;color:#E6ECF5;font-family:Segoe UI,Inter,system-ui,sans-serif;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:48px 24px}
+.band{background:#13203A;border:1px solid #24365A;border-radius:14px;padding:16px 20px;margin-bottom:28px;color:#C9D5E8}
+.band b{color:#8AB4FF}
+h1{font-size:30px;margin:0 0 12px;color:#fff}
+p,li{color:#B7C3D6}
+a{color:#8AB4FF}
+code{background:#111A2E;border:1px solid #1E2B45;border-radius:6px;padding:2px 6px;color:#E6ECF5}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+td,th{border-bottom:1px solid #1E2B45;padding:10px 8px;text-align:left;font-size:15px}
+th{color:#8494AD;font-weight:600}
+.r{color:#F08A5D;font-weight:600}.a{color:#E8B73A;font-weight:600}.g{color:#3DBE7A;font-weight:600}
+</style></head>
+<body><main><div class="band"><b>ZAREV TEST SAYFASI - ZARARSIZ.</b> Bu sayfa hiçbir komut çalıştırmaz, hiçbir şey indirmez ve panoya hiçbir şey kopyalamaz. Yalnızca Zarev Shield'ın web içerik taramasını denemek içindir.</div><h1>Zarev Shield web içerik taraması testleri</h1><p>Zarev Shield <b>Premium</b> ile, Web Koruması ve <b>Web sitesi içerik taraması</b> açıkken bu sayfaları tarayıcıda aç. Zarev sayfayı kendi indirip tarar; bildirim birkaç saniye içinde gelir.</p><table><tr><th>Sayfa</th><th>Ne sınanır</th><th>Beklenen</th></tr><tr><td><a href="zararli.html">zararli.html</a></td><td>Test işareti (sayfa içi)</td><td class="r">Zararlı içerik</td></tr><tr><td><a href="supheli.html">supheli.html</a></td><td>Test işareti (şüpheli seviye)</td><td class="a">Güvensiz olabilir</td></tr><tr><td><a href="harici.html">harici.html</a></td><td>Test işareti (harici .js)</td><td class="r">Zararlı içerik</td></tr><tr><td><a href="clickfix.html">clickfix.html</a></td><td>Gerçek kural: sahte doğrulama</td><td class="r">Zararlı içerik</td></tr><tr><td><a href="madenci.html">madenci.html</a></td><td>Gerçek kural: kripto madenci</td><td class="r">Zararlı içerik</td></tr><tr><td><a href="temiz.html">temiz.html</a></td><td>Temiz sayfa</td><td class="g">Bildirim yok</td></tr></table><p>Aynı sayfayı 30 dakika içinde tekrar açarsan Zarev önceki sonucu hatırlar. "Bu siteye güven" dediysen o site için uyarı vermez.</p><p><a href="index.html">Tüm testler</a></p></main></body></html>
